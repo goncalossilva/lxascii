@@ -11,3 +11,6 @@ wheels/
 
 # SSH host key
 ssh_host_key
+
+# Crawler output
+site/
